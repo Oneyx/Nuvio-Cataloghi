@@ -1,18 +1,17 @@
 {
-  "type": "movie",
-  "id": "dc_company_catalog",
-  "name": "DC Films Official",
-  "extra": [
+  "version": "1.0.0",
+  "catalogs": [
     {
-      "name": "genre",
-      "isRequired": false
+      "id": "dc_movies_tmdb",
+      "name": "DC Films Official",
+      "type": "movie",
+      "provider": "tmdb",
+      "extra": [],
+      "options": {
+        "with_companies": "128064",
+        "sort_by": "primary_release_date.desc"
+      }
     }
   ],
-  "options": {
-    "provider": "tmdb",
-    "query_params": {
-      "with_companies": "128064",
-      "sort_by": "primary_release_date.desc"
-    }
-  }
+  "settings": {}
 }
