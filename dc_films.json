@@ -1,0 +1,18 @@
+{
+  "type": "movie",
+  "id": "dc_company_catalog",
+  "name": "DC Films Official",
+  "extra": [
+    {
+      "name": "genre",
+      "isRequired": false
+    }
+  ],
+  "options": {
+    "provider": "tmdb",
+    "query_params": {
+      "with_companies": "128064",
+      "sort_by": "primary_release_date.desc"
+    }
+  }
+}
