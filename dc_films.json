@@ -1,17 +1,14 @@
 {
-  "version": "1.0.0",
+  "gids": [],
   "catalogs": [
     {
-      "id": "dc_movies_tmdb",
+      "id": "dc_films_discover",
       "name": "DC Films Official",
       "type": "movie",
       "provider": "tmdb",
-      "extra": [],
-      "options": {
-        "with_companies": "128064",
-        "sort_by": "primary_release_date.desc"
-      }
+      "rp": "discover/movie?with_companies=128064&sort_by=primary_release_date.desc",
+      "extra": []
     }
   ],
-  "settings": {}
+  "rp": {}
 }
